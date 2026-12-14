@@ -3,7 +3,7 @@
 [Home](https://github.com/pembers1/portfolio-homepage#data-analytics--business-intelligence-portfolio)
 
 ## Project Summary
-Developed an Excel-based inventory recommendation engine to support retail stock recall planning. The solution analyses sales performance, stock positions, warehouse availability and inventory cover metrics to generate statistically supported recall quantity recommendations, reducing manual effort and improving decision consistency.
+Developed an Excel-based inventory recommendation engine to support retail stock recall planning. The solution analyses sales performance, stock positions, warehouse availability and inventory cover metrics to generate data-driven, rules-based recall quantity recommendations, reducing manual effort and improving decision consistency.
 
 ## Business Problem
 After styles had been identified for recall, stock controllers still needed to manually determine how many pairs should be recalled.
